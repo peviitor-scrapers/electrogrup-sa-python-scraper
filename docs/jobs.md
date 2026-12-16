@@ -8,7 +8,7 @@
 | Brand | ELECTROGRUP |
 | Website | https://electrogrup.ro |
 | Career | https://electrogrup.applytojob.com/apply/jobs/ |
-| LastScraped | 2026-12-15 |
+| LastScraped | 2026-12-16 |
 
 ## Jobs (74)
 
@@ -213,7 +213,7 @@
 ### Inginer Constructii Civile
 
 - **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/TrwICcbMIz](https://electrogrup.applytojob.com/apply/jobs/details/TrwICcbMIz)
-- **Location**: Constanta
+- **Location**: Medgidia
 - **Status**: scraped
 
 ### Inginer Implementare Electrice
@@ -457,4 +457,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-15T00:57:51Z_
+_Generated at 2026-12-16T02:01:59Z_
