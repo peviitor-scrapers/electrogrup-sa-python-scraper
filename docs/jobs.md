@@ -8,15 +8,9 @@
 | Brand | ELECTROGRUP |
 | Website | https://electrogrup.ro |
 | Career | https://electrogrup.applytojob.com/apply/jobs/ |
-| LastScraped | 2026-12-20 |
+| LastScraped | 2026-12-21 |
 
-## Jobs (73)
-
-### Inginer Ofertare Energetic
-
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/bL6rHPpidb](https://electrogrup.applytojob.com/apply/jobs/details/bL6rHPpidb)
-- **Location**: Bucuresti
-- **Status**: scraped
+## Jobs (76)
 
 ### Inginer Ofertare Energetic
 
@@ -24,16 +18,22 @@
 - **Location**: Cluj-Napoca
 - **Status**: scraped
 
-### SCADA Engineer
+### Inginer Ofertare Energetic
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/PVQhsUXFlR](https://electrogrup.applytojob.com/apply/jobs/details/PVQhsUXFlR)
-- **Location**: Cluj-Napoca
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/bL6rHPpidb](https://electrogrup.applytojob.com/apply/jobs/details/bL6rHPpidb)
+- **Location**: Bucuresti
 - **Status**: scraped
 
 ### SCADA Engineer
 
 - **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/hovUA2LIdx](https://electrogrup.applytojob.com/apply/jobs/details/hovUA2LIdx)
 - **Location**: Bucharest
+- **Status**: scraped
+
+### SCADA Engineer
+
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/PVQhsUXFlR](https://electrogrup.applytojob.com/apply/jobs/details/PVQhsUXFlR)
+- **Location**: Cluj-Napoca
 - **Status**: scraped
 
 ### Area Construction Manager
@@ -54,16 +54,22 @@
 - **Location**: Bucuresti
 - **Status**: scraped
 
-### Coordonator Proiecte Tehnice Energetice
+### Coordonator Proiectare Constructii si Instalatii
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/LbjY46Sy4d](https://electrogrup.applytojob.com/apply/jobs/details/LbjY46Sy4d)
-- **Location**: Bucuresti
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/7v4feo4DlG](https://electrogrup.applytojob.com/apply/jobs/details/7v4feo4DlG)
+- **Location**: Cluj-Napoca
 - **Status**: scraped
 
 ### Coordonator Proiecte Tehnice Energetice
 
 - **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/xnjcGxFHjv](https://electrogrup.applytojob.com/apply/jobs/details/xnjcGxFHjv)
 - **Location**: Cluj-Napoca
+- **Status**: scraped
+
+### Coordonator Proiecte Tehnice Energetice
+
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/LbjY46Sy4d](https://electrogrup.applytojob.com/apply/jobs/details/LbjY46Sy4d)
+- **Location**: Bucuresti
 - **Status**: scraped
 
 ### Cost Controller
@@ -98,14 +104,8 @@
 
 ### Expert HSE
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/BXma5vfkjr](https://electrogrup.applytojob.com/apply/jobs/details/BXma5vfkjr)
-- **Location**: Iasi
-- **Status**: scraped
-
-### Expert HSE
-
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/r7tEaUfpRv](https://electrogrup.applytojob.com/apply/jobs/details/r7tEaUfpRv)
-- **Location**: Piatra-Neamt
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/xSlCXpnIe1](https://electrogrup.applytojob.com/apply/jobs/details/xSlCXpnIe1)
+- **Location**: Sibiu
 - **Status**: scraped
 
 ### Expert HSE
@@ -116,8 +116,26 @@
 
 ### Expert HSE
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/7fMR6EmvUy](https://electrogrup.applytojob.com/apply/jobs/details/7fMR6EmvUy)
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/BXma5vfkjr](https://electrogrup.applytojob.com/apply/jobs/details/BXma5vfkjr)
+- **Location**: Iasi
+- **Status**: scraped
+
+### Expert HSE
+
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/tm1EIViHE6](https://electrogrup.applytojob.com/apply/jobs/details/tm1EIViHE6)
+- **Location**: Piatra-Neamt
+- **Status**: scraped
+
+### Expert HSE
+
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/QZq7PBtStP](https://electrogrup.applytojob.com/apply/jobs/details/QZq7PBtStP)
 - **Location**: Medgidia
+- **Status**: scraped
+
+### Expert HSE
+
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/yusMIWWjJN](https://electrogrup.applytojob.com/apply/jobs/details/yusMIWWjJN)
+- **Location**: Satu Mare
 - **Status**: scraped
 
 ### Gestionar
@@ -152,14 +170,14 @@
 
 ### Inginer Calitate Civile
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k](https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k)
-- **Location**: Constanta
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb](https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb)
+- **Location**: Cluj-Napoca
 - **Status**: scraped
 
 ### Inginer Calitate Civile
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb](https://electrogrup.applytojob.com/apply/jobs/details/4Hx8ssFldb)
-- **Location**: Cluj-Napoca
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k](https://electrogrup.applytojob.com/apply/jobs/details/eUrJcp8V7k)
+- **Location**: Constanta
 - **Status**: scraped
 
 ### Inginer Calitate Constructii
@@ -176,8 +194,8 @@
 
 ### Inginer Calitate Electrice
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/oguBZks74u](https://electrogrup.applytojob.com/apply/jobs/details/oguBZks74u)
-- **Location**: Bucuresti
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/aACOOYIBiP](https://electrogrup.applytojob.com/apply/jobs/details/aACOOYIBiP)
+- **Location**: Constanta
 - **Status**: scraped
 
 ### Inginer Calitate Electrice
@@ -188,8 +206,8 @@
 
 ### Inginer Calitate Electrice
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/aACOOYIBiP](https://electrogrup.applytojob.com/apply/jobs/details/aACOOYIBiP)
-- **Location**: Constanta
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/oguBZks74u](https://electrogrup.applytojob.com/apply/jobs/details/oguBZks74u)
+- **Location**: Bucuresti
 - **Status**: scraped
 
 ### Inginer Calitate Instalatii
@@ -218,14 +236,14 @@
 
 ### Inginer Implementare Electrice
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w](https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w)
-- **Location**: Piatra-Neamt
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf](https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf)
+- **Location**: Sibiu
 - **Status**: scraped
 
 ### Inginer Implementare Electrice
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf](https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf)
-- **Location**: Sibiu
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w](https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w)
+- **Location**: Piatra-Neamt
 - **Status**: scraped
 
 ### Inginer Implementare IT_MT
@@ -248,14 +266,14 @@
 
 ### Inginer Ofertare Regenerabile
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/LMxWN4v9hE](https://electrogrup.applytojob.com/apply/jobs/details/LMxWN4v9hE)
-- **Location**: Bucuresti
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/qYiMOOmNyb](https://electrogrup.applytojob.com/apply/jobs/details/qYiMOOmNyb)
+- **Location**: Cluj-Napoca
 - **Status**: scraped
 
 ### Inginer Ofertare Regenerabile
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/qYiMOOmNyb](https://electrogrup.applytojob.com/apply/jobs/details/qYiMOOmNyb)
-- **Location**: Cluj-Napoca
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/LMxWN4v9hE](https://electrogrup.applytojob.com/apply/jobs/details/LMxWN4v9hE)
+- **Location**: Bucuresti
 - **Status**: scraped
 
 ### Inginer Proiectant Drumuri
@@ -266,19 +284,13 @@
 
 ### Inginer Proiectant Instalatii Secundare
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS](https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS)
-- **Location**: Cluj-Napoca
-- **Status**: scraped
-
-### Inginer Proiectant Instalatii Secundare
-
 - **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY](https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY)
 - **Location**: Bucuresti
 - **Status**: scraped
 
-### Inginer Proiectare Constructii
+### Inginer Proiectant Instalatii Secundare
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/UGD5eq04pv](https://electrogrup.applytojob.com/apply/jobs/details/UGD5eq04pv)
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS](https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS)
 - **Location**: Cluj-Napoca
 - **Status**: scraped
 
@@ -288,9 +300,9 @@
 - **Location**: Bucuresti
 - **Status**: scraped
 
-### Inginer Proiectare Instalatii Electrice Primare
+### Inginer Proiectare Constructii
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj](https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj)
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/UGD5eq04pv](https://electrogrup.applytojob.com/apply/jobs/details/UGD5eq04pv)
 - **Location**: Cluj-Napoca
 - **Status**: scraped
 
@@ -298,6 +310,12 @@
 
 - **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/0lIDQtu2zZ](https://electrogrup.applytojob.com/apply/jobs/details/0lIDQtu2zZ)
 - **Location**: Bucuresti
+- **Status**: scraped
+
+### Inginer Proiectare Instalatii Electrice Primare
+
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj](https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj)
+- **Location**: Cluj-Napoca
 - **Status**: scraped
 
 ### Maistru Constructii
@@ -314,8 +332,8 @@
 
 ### Maistru Electrician
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/ZfPQD84gcR](https://electrogrup.applytojob.com/apply/jobs/details/ZfPQD84gcR)
-- **Location**: Slatina
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/K0hITWlMwW](https://electrogrup.applytojob.com/apply/jobs/details/K0hITWlMwW)
+- **Location**: Cluj-Napoca
 - **Status**: scraped
 
 ### Maistru Electrician
@@ -326,8 +344,8 @@
 
 ### Maistru Electrician
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/K0hITWlMwW](https://electrogrup.applytojob.com/apply/jobs/details/K0hITWlMwW)
-- **Location**: Cluj-Napoca
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/ZfPQD84gcR](https://electrogrup.applytojob.com/apply/jobs/details/ZfPQD84gcR)
+- **Location**: Slatina
 - **Status**: scraped
 
 ### Manager Ofertare Energetic
@@ -362,14 +380,14 @@
 
 ### Project Manager
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/Xi15RAfMGY](https://electrogrup.applytojob.com/apply/jobs/details/Xi15RAfMGY)
-- **Location**: Cluj-Napoca
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/2Gq9LtI6UI](https://electrogrup.applytojob.com/apply/jobs/details/2Gq9LtI6UI)
+- **Location**: Bucuresti
 - **Status**: scraped
 
 ### Project Manager
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/2Gq9LtI6UI](https://electrogrup.applytojob.com/apply/jobs/details/2Gq9LtI6UI)
-- **Location**: Bucuresti
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/Xi15RAfMGY](https://electrogrup.applytojob.com/apply/jobs/details/Xi15RAfMGY)
+- **Location**: Cluj-Napoca
 - **Status**: scraped
 
 ### Responsabil Mentenanta Flota Auto
@@ -451,4 +469,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-20T11:48:14Z_
+_Generated at 2026-12-21T14:35:36Z_
