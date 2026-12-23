@@ -8,9 +8,9 @@
 | Brand | ELECTROGRUP |
 | Website | https://electrogrup.ro |
 | Career | https://electrogrup.applytojob.com/apply/jobs/ |
-| LastScraped | 2026-12-22 |
+| LastScraped | 2026-12-23 |
 
-## Jobs (76)
+## Jobs (75)
 
 ### Inginer Ofertare Energetic
 
@@ -156,12 +156,6 @@
 - **Location**: Targu Mures
 - **Status**: scraped
 
-### Gestionar
-
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/HUpAGflieD](https://electrogrup.applytojob.com/apply/jobs/details/HUpAGflieD)
-- **Location**: Medgidia
-- **Status**: scraped
-
 ### Inginer Autorizari
 
 - **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/91RL3vzvUe](https://electrogrup.applytojob.com/apply/jobs/details/91RL3vzvUe)
@@ -236,14 +230,14 @@
 
 ### Inginer Implementare Electrice
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf](https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf)
-- **Location**: Sibiu
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w](https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w)
+- **Location**: Piatra-Neamt
 - **Status**: scraped
 
 ### Inginer Implementare Electrice
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w](https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w)
-- **Location**: Piatra-Neamt
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf](https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf)
+- **Location**: Sibiu
 - **Status**: scraped
 
 ### Inginer Implementare IT_MT
@@ -350,14 +344,14 @@
 
 ### Manager Ofertare Energetic
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/qpE7TIfu2o](https://electrogrup.applytojob.com/apply/jobs/details/qpE7TIfu2o)
-- **Location**: Bucuresti
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/DfbM8KYoFv](https://electrogrup.applytojob.com/apply/jobs/details/DfbM8KYoFv)
+- **Location**: Cluj-Napoca
 - **Status**: scraped
 
 ### Manager Ofertare Energetic
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/DfbM8KYoFv](https://electrogrup.applytojob.com/apply/jobs/details/DfbM8KYoFv)
-- **Location**: Cluj-Napoca
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/qpE7TIfu2o](https://electrogrup.applytojob.com/apply/jobs/details/qpE7TIfu2o)
+- **Location**: Bucuresti
 - **Status**: scraped
 
 ### Operator Utilaje (Telehandler)
@@ -469,4 +463,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-22T13:41:17Z_
+_Generated at 2026-12-23T13:19:56Z_
