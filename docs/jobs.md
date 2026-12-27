@@ -8,7 +8,7 @@
 | Brand | ELECTROGRUP |
 | Website | https://electrogrup.ro |
 | Career | https://electrogrup.applytojob.com/apply/jobs/ |
-| LastScraped | 2026-12-26 |
+| LastScraped | 2026-12-27 |
 
 ## Jobs (75)
 
@@ -463,4 +463,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-26T12:39:01Z_
+_Generated at 2026-12-27T12:51:04Z_
