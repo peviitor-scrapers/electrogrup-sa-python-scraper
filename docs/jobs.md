@@ -8,9 +8,9 @@
 | Brand | ELECTROGRUP |
 | Website | https://electrogrup.ro |
 | Career | https://electrogrup.applytojob.com/apply/jobs/ |
-| LastScraped | 2026-12-28 |
+| LastScraped | 2026-12-29 |
 
-## Jobs (71)
+## Jobs (74)
 
 ### Inginer Ofertare Energetic
 
@@ -438,5 +438,23 @@
 - **Location**: Ploiesti
 - **Status**: scraped
 
+### ELECTRICIAN ÎN CONSTRUCTII CIVILE SI INDUSTRIALE
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3460970](https://mediere.anofm.ro/app/module/mediere/job/3460970)
+- **Location**: CLUJ-NAPOCA
+- **Status**: scraped
+
+### ELECTRICIAN MONTARE SI REPARATII LINII ELECTRICE AERIENE
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3460961](https://mediere.anofm.ro/app/module/mediere/job/3460961)
+- **Location**: CLUJ-NAPOCA
+- **Status**: scraped
+
+### MAISTRU ENERGETICIAN/ELECTRICIAN
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3460914](https://mediere.anofm.ro/app/module/mediere/job/3460914)
+- **Location**: CLUJ-NAPOCA
+- **Status**: scraped
+
 ---
-_Generated at 2026-12-28T15:53:04Z_
+_Generated at 2026-12-29T14:44:10Z_
